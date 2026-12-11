@@ -68,7 +68,7 @@ fetch_component() {
 
 declare -A COMPONENTS=(
     [batchgateway]="llm-d-batch-gateway-operator|config|01dc23f81676b3b8c62643d583a8257abe5e5c92|01dc23f81676b3b8c62643d583a8257abe5e5c92"
-    [maascontroller]="models-as-a-service|deployment/base/maas-controller|a44f0c6498aba9138a8689728c5c342844f6dae7|2563f10548862dd8fad6c8e25e69ffb686fbb4a5"
+    [maascontroller]="models-as-a-service|deployment/base/maas-controller|a44f0c6498aba9138a8689728c5c342844f6dae7|c8fc332c853773d4415b1a03849ac8c656182b52"
 )
 
 for component_name in "${!COMPONENTS[@]}"; do
